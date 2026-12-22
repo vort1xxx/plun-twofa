@@ -1,2 +1,9 @@
-# plun-twofa
-Independent 2FA module source archive and update manifest for plun.
+# plun 2FA
+
+Независимый репозиторий модуля 2FA для plun.
+
+- `module.zip` — установочный архив исходного кода; внутри папка `twofa_module/`.
+- `manifest.json` — версия модуля и SHA-256 архива для обновлятора plun.
+- Настройки, TOTP-секреты и история выдачи находятся только на сервере plun и не включены в архив.
+
+Начальная версия соответствует исходному коду plun из коммита 3667bc3b416b8f3e5ea7feec9c120e99a81d5335.
