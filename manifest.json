@@ -1,6 +1,6 @@
 {
   "schema": 1,
   "module": "twofa_module",
-  "version": "1.0.0",
-  "sha256": "79a93eaf8389762941eebddeb16f2fd0195a9222b381fb323e2549973dda8712"
+  "version": "1.0.1",
+  "sha256": "46463f9318f4cbe76fa2532065b80d3871a2c4d0b20c287e144575a334910a2e"
 }
